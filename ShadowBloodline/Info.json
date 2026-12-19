@@ -1,0 +1,17 @@
+{
+    "Id": "ShadowBloodline",
+    "DisplayName": "Shadow Bloodline (Bloodrager)",
+    "Author": "slythernim",
+    "Version": "1.0.0",
+    "ManagerVersion": "0.23.0",
+    "AssemblyName": "ShadowBloodline.dll",
+    "EntryMethod": "ShadowBloodline.Main.Load",
+    "Requirements": [
+        "TabletopTweaks-Core"
+    ],
+    "LoadAfter": [
+        "TabletopTweaks-Core",
+        "TabletopTweaks-Base",
+        "CharacterOptionsPlus"
+    ]
+}

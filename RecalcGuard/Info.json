@@ -1,0 +1,9 @@
+{
+    "Id": "RecalcGuard",
+    "DisplayName": "Recalc Guard",
+    "Author": "slythernim",
+    "Version": "1.0.0",
+    "ManagerVersion": "0.23.0",
+    "AssemblyName": "RecalcGuard.dll",
+    "EntryMethod": "RecalcGuard.Main.Load"
+}
