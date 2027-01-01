@@ -1,0 +1,10 @@
+{
+    "Id": "OneAivu",
+    "DisplayName": "One Aivu Is Enough",
+    "Author": "slythernim",
+    "Version": "1.0.0",
+    "ManagerVersion": "0.23.0",
+    "AssemblyName": "OneAivu.dll",
+    "EntryMethod": "OneAivu.Main.Load",
+    "LoadAfter": [ "TabletopTweaks-Core", "TabletopTweaks-Base", "CharacterOptionsPlus", "0ToyBox0" ]
+}
